@@ -3,7 +3,7 @@ module github.com/fireflycore/go-etcd
 go 1.27.3
 
 require (
-	github.com/fireflycore/go-utils v0.3.9
+	github.com/fireflycore/go-utils v0.3.10
 	go.etcd.io/etcd/client/v3 v3.6.14
 )
 

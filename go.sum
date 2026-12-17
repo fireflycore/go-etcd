@@ -6,8 +6,8 @@ github.com/coreos/go-systemd/v22 v22.6.0 h1:aGVa/v8B7hpb0TKl0MWoAavPDmHvobFe5R5z
 github.com/coreos/go-systemd/v22 v22.6.0/go.mod h1:iG+pp635Fo7ZmV/j14KUcmEyWF+0X7Lua8rrTWzYgWU=
 github.com/davecgh/go-spew v1.1.2-0.20180830191138-d8f796af33cc h1:U9qPSI2PIWSS1VwoXQT9A3Wy9MM3WgvqSxFWenqJduM=
 github.com/davecgh/go-spew v1.1.2-0.20180830191138-d8f796af33cc/go.mod h1:J7Y8YcW2NihsgmVo/mv3lAwl/skON4iLHjSsI+c5H38=
-github.com/fireflycore/go-utils v0.3.9 h1:0sFDw+MusHZKcJNdBDufVYu/FiRhSDZu5AgBRW7JtU8=
-github.com/fireflycore/go-utils v0.3.9/go.mod h1:NlwInKCmlFFesJuU9tNTEmOwEA3Wq63byonRwv+lEgY=
+github.com/fireflycore/go-utils v0.3.10 h1:cEB2E3wD7ztEnuzc4If9DrOC92DZb0fxMuuWuAZHvaM=
+github.com/fireflycore/go-utils v0.3.10/go.mod h1:NlwInKCmlFFesJuU9tNTEmOwEA3Wq63byonRwv+lEgY=
 github.com/go-logr/logr v1.4.4 h1:tG4xh9yMsRCAiodLVTxyrkzSZ9+o0L1Kg/+cPVcbP/8=
 github.com/go-logr/logr v1.4.4/go.mod h1:9T104GzyrTigFIr8wt5mBrctHMim0Nb2HLGrmQ40KvY=
 github.com/go-logr/stdr v1.2.2 h1:hSWxHoqTgW2S2qGc0LTAI563KZ5YKYRhT3MFKZMbjag=
